@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Gold star/sparkle for Memoar -->
+    <path
+        android:fillColor="#F5C563"
+        android:pathData="M54,28L58.09,42.26L72.18,42.26L60.55,51.14L64.64,65.38L54,56.27L43.36,65.38L47.45,51.14L35.82,42.26L49.91,42.26Z" />
+    <path
+        android:fillColor="#F5C563"
+        android:alpha="0.5"
+        android:pathData="M54,68L56.5,74L62,74L57.5,77.5L59.5,83.5L54,80L48.5,83.5L50.5,77.5L46,74L51.5,74Z" />
+</vector>

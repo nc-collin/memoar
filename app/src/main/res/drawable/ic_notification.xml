@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Star/sparkle icon for notification -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,2L14.09,8.26L20.18,8.26L15.05,12.14L17.14,18.38L12,14.27L6.86,18.38L8.95,12.14L3.82,8.26L9.91,8.26Z" />
+</vector>
