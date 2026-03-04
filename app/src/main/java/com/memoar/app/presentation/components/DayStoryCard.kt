@@ -24,7 +24,7 @@ import androidx.compose.ui.unit.dp
 import coil.compose.AsyncImage
 import com.memoar.app.domain.model.JournalEntry
 import com.memoar.app.presentation.theme.MemoarTheme
-import com.memoar.app.presentation.theme.Primary
+import com.memoar.app.presentation.theme.DustyRose
 import com.memoar.app.presentation.util.DateUtils
 
 @Composable
@@ -110,7 +110,7 @@ fun DayStoryCard(
                     Text(
                         text = "\u2B50",
                         style = MemoarTheme.typography.body,
-                        color = Primary
+                        color = DustyRose
                     )
                     Spacer(modifier = Modifier.width(8.dp))
                     Column(modifier = Modifier.weight(1f)) {

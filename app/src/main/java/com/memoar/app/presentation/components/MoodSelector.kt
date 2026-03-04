@@ -67,7 +67,7 @@ private fun MoodItem(
     Column(
         horizontalAlignment = Alignment.CenterHorizontally,
         modifier = Modifier
-            .semantics { contentDescription = "Mood: ${mood.label}" }
+            .semantics { contentDescription = "Mood: " + mood.label }
             .clickable(
                 interactionSource = remember { MutableInteractionSource() },
                 indication = null,
@@ -77,6 +77,7 @@ private fun MoodItem(
     ) {
         val bgColor = if (isSelected) mood.color.copy(alpha = 0.2f) else Color.Transparent
         val borderColor = if (isSelected) mood.color else MemoarTheme.colors.onSurfaceVariant.copy(alpha = 0.3f)
+        val iconSize = if (isSelected) 32.dp else 28.dp
 
         Column(
             horizontalAlignment = Alignment.CenterHorizontally,
@@ -91,10 +92,9 @@ private fun MoodItem(
                     shape = CircleShape
                 )
         ) {
-            Text(
-                text = mood.emoji,
-                fontSize = MemoarTheme.typography.headline.fontSize,
-                textAlign = TextAlign.Center
+            MoodIcon(
+                mood = mood,
+                size = iconSize
             )
         }
 

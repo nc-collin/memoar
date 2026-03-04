@@ -10,6 +10,9 @@ import com.memoar.app.data.local.entity.JournalEntryEntity
 import kotlinx.coroutines.flow.Flow
 import java.time.LocalDate
 
+data class CalendarDayInfoEntity(val date: LocalDate, val mood: String)
+data class MoodCountEntity(val mood: String, val count: Int)
+
 @Dao
 interface JournalEntryDao {
 
@@ -39,6 +42,15 @@ interface JournalEntryDao {
 
     @Query("SELECT text FROM highlights ORDER BY RANDOM() LIMIT 1")
     suspend fun getRandomHighlightText(): String?
+
+    @Query("SELECT date, mood FROM journal_entries WHERE date BETWEEN :start AND :end ORDER BY date ASC")
+    fun getEntriesForMonth(start: LocalDate, end: LocalDate): Flow<List<CalendarDayInfoEntity>>
+
+    @Query("SELECT mood, COUNT(*) as count FROM journal_entries WHERE date BETWEEN :start AND :end GROUP BY mood")
+    fun getMoodDistribution(start: LocalDate, end: LocalDate): Flow<List<MoodCountEntity>>
+
+    @Query("SELECT date FROM journal_entries ORDER BY date DESC")
+    fun getAllDatesDescending(): Flow<List<LocalDate>>
 
     @Transaction
     suspend fun saveEntryWithHighlights(

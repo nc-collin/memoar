@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="28"
+    android:viewportHeight="28">
+    <!-- Sparkle star for Amazing -->
+    <path
+        android:fillColor="#E8A87C"
+        android:pathData="M14,2 L15.8,10.2 L24,12 L15.8,13.8 L14,22 L12.2,13.8 L4,12 L12.2,10.2 Z" />
+    <path
+        android:fillColor="#F2CA7E"
+        android:pathData="M6,4 L6.9,7.1 L10,8 L6.9,8.9 L6,12 L5.1,8.9 L2,8 L5.1,7.1 Z" />
+    <path
+        android:fillColor="#F2CA7E"
+        android:pathData="M22,18 L22.7,20.3 L25,21 L22.7,21.7 L22,24 L21.3,21.7 L19,21 L21.3,20.3 Z" />
+</vector>

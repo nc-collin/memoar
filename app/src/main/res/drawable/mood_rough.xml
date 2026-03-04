@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="28"
+    android:viewportHeight="28">
+    <!-- Slight frown for Rough -->
+    <path
+        android:fillColor="#C4A67A"
+        android:pathData="M14,2 C7.37,2 2,7.37 2,14 C2,20.63 7.37,26 14,26 C20.63,26 26,20.63 26,14 C26,7.37 20.63,2 14,2 Z" />
+    <!-- Eyes slightly concerned -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M10,11 C10,12.1 9.1,13 8,13 C6.9,13 6,12.1 6,11 C6,9.9 6.9,9 8,9 C9.1,9 10,9.9 10,11 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M22,11 C22,12.1 21.1,13 20,13 C18.9,13 18,12.1 18,11 C18,9.9 18.9,9 20,9 C21.1,9 22,9.9 22,11 Z" />
+    <!-- Slight frown -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M8,20 Q14,16 20,20" />
+</vector>

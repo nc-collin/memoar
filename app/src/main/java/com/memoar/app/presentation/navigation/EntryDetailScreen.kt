@@ -36,7 +36,7 @@ fun EntryDetailScreen(
     viewModel: HomeViewModel = hiltViewModel()
 ) {
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
-    val entry = uiState.entries.find { it.id == entryId }
+    val entry = uiState.allEntries.find { it.id == entryId }
 
     Column(
         modifier = Modifier
